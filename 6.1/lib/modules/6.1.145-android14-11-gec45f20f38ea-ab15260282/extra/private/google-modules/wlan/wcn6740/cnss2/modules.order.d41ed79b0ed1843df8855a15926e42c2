@@ -1,0 +1,11 @@
+extra/private/google-modules/wlan/wcn6740/cnss2/cnss_utils/cnss_utils.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/cnss_utils/wlan_firmware_service.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/cnss_utils/cnss_plat_ipc_qmi_svc.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/cnss2/cnss2.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/cnss_genl/cnss_nl.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/cnss_prealloc/cnss_prealloc.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/mhi/core/mhi.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/qmi/qmi_helpers.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/qrtr/qrtr.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/qrtr/qrtr-mhi.ko
+extra/private/google-modules/wlan/wcn6740/cnss2/wlan_mac/google_wlan_mac.ko
